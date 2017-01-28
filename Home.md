@@ -6,9 +6,11 @@ Welcome to the Python-Tutorials wiki!
 
 -Adv Python 
 
--Machine Learning
+-Machine Learning  (NPTEL)
 
--Apache Spark
+-Machine Learning using Python (Big Data University) 
+
+-Apache Spark  (Big Data University)
 
 -Big Data and Analytics
 
